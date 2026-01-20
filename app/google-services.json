@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60806656107",
+    "project_id": "hotel-app-85318",
+    "storage_bucket": "hotel-app-85318.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60806656107:android:1fc0adab8f68d1619f812e",
+        "android_client_info": {
+          "package_name": "com.remi.bloom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATr8Lip6pq_G9jNOQvxAQfuzMT-uMdtYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
